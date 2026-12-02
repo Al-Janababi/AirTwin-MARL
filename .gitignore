@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+beijing_csv/
+beijing_cache.npz
+smoke*/
+*.log
